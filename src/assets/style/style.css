@@ -1,0 +1,318 @@
+/* Макет түстері */
+:root {
+    --gray-bg: #888888;      /* Все новости */
+    --orange-bg: #F2994A;    /* Категории */
+    --red-bg: #EB5757;       /* Назад (Detail) */
+    --green-bg: #27AE60;     /* Футбол (Category detail) */
+    --dark-header: #333333;  /* Негізгі қара меню */
+}
+
+/* Бүкіл контейнер */
+.App {
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    min-height: 100vh;
+}
+
+/* Басты беттегі жаңалықтар стилі */
+.post-link {
+    padding: 16px 20px;
+    border-bottom: 1px solid #E0E0E0;
+    text-decoration: none;
+    display: block;
+}
+
+.post-link h2 {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000;
+    margin-bottom: 4px;
+}
+
+.post-info {
+    font-size: 12px;
+    color: #BDBDBD; /* Сұр түсті мәтін */
+}
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Екі баған */
+    gap: 16px;
+    padding: 20px;
+    background-color: #F2F2F2; /* Артқы фон сәл сұрғылт */
+}
+
+.category-card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    aspect-ratio: 1 / 1; /* Квадрат қылу */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.icon-box {
+    margin-bottom: 8px;
+}
+
+.category-name {
+    font-size: 13px;
+    color: #828282;
+}
+/* Header динамикалық түстері */
+.home-bg { 
+    background-color: #888888 !important; 
+} /* Сұр */
+
+.categories-bg { 
+    background-color: #F2994A !important; 
+} /* Қызғылт сары */
+
+.category-detail-bg { 
+    background-color: #27AE60 !important; 
+} /* Жасыл */
+
+.post-detail-bg { 
+    background-color: #EB5757 !important; 
+} /* Қызыл */
+
+.header-subheader {
+    transition: background-color 0.3s ease; /* Түс бірқалыпты ауысуы үшін */
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+/* Header түстері (Макет бойынша) */
+.home-bg { background-color: #888888; }       /* Сұр */
+.categories-bg { background-color: #F2994A; } /* Қызғылт сары */
+.category-detail-bg { background-color: #27AE60; } /* Жасыл */
+.post-detail-bg { background-color: #EB5757; }   /* Қызыл */
+
+.header-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-top {
+    background-color: #333333;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+}
+
+.menu-icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.header-subheader {
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.back-btn-wrapper {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.arrow-icon {
+    margin-right: 8px;
+    font-size: 18px;
+}
+/* Категориялар бетінің жалпы фоны */
+.categories-page {
+    background-color: #ffffff;
+    min-height: calc(100vh - 100px); /* Header-ден қалған орынды алу */
+    padding: 20px;
+}
+
+/* Категориялар торы (Grid) */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Екі баған */
+    gap: 20px; /* Карточкалар арасындағы қашықтық */
+    justify-items: center;
+}
+
+/* Жеке категория карточкасы */
+.category-card {
+    background: #FFFFFF;
+    border: 1px solid #E0E0E0; /* Жіңішке жиек */
+    border-radius: 32px; /* Макеттегідей қатты дөңгеленген бұрыштар */
+    width: 100%;
+    max-width: 160px;
+    aspect-ratio: 1 / 1; /* Квадрат пішін */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02); /* Жеңіл көлеңке */
+}
+
+/* Карточканы басқанда немесе меңзерді апарғандағы эффект */
+.category-card:active {
+    transform: scale(0.95);
+    background-color: #f9f9f9;
+}
+
+/* Иконка тұратын блок */
+.icon-box {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Иконканың өзі */
+.category-icon {
+    width: 60px; /* Макетке сәйкес өлшем */
+    height: 60px;
+    object-fit: contain;
+}
+
+/* Категория атауы */
+.category-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #4F4F4F;
+    text-align: center;
+}
+
+/* "Все новости" карточкасы үшін ерекше стиль (макетте бірінші тұр) */
+.category-card:first-child {
+    background-color: #F2F2F2; /* Сәл сұрғылт фон */
+    border: none;
+}
+/* Бұл бөлімді алып таста немесе өзгерт */
+.category-card:first-child {
+    background-color: #ffffff; /* Әдепкі бойынша ақ */
+    border: 1px solid #E0E0E0;
+}
+
+/* "Все новости" үшін арнайы класс (Макеттегі сұр карточка) */
+.all-news-card {
+    background-color: #F2F2F2 !important; 
+    border: none !important;
+}
+.auth-btn {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    border: 1px solid #555;
+    padding: 4px 10px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.auth-btn:hover {
+    background: #444;
+}
+
+.logout-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.logout-btn:hover {
+    background: #c0392b;
+}
+
+/* Header-top ішіндегі элементтерді реттеу */
+.header-top {
+    height: 50px;
+    background-color: #222;
+}
+/* Тіркелу және Кіру формасының контейнері */
+.auth-form {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
+
+.auth-form h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Инпуттарды бағыттау (бір бағанға қою) */
+.auth-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Инпуттар арасындағы қашықтық */
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box; /* Padding-тің сыртқа шықпауы үшін */
+}
+
+/* Инпутқа басқандағы эффект (фокус) */
+.auth-form input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.2);
+}
+
+/* Батырманың стилі */
+.auth-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #222; /* Қара түс, сенің Header-іңе сәйкес */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+}
+
+.auth-form button:hover {
+    background-color: #444;
+}
+
+/* "Тіркелу" немесе "Кіру" сілтемесі үшін */
+.auth-footer {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.auth-footer a {
+    color: #3498db;
+    text-decoration: none;
+}
